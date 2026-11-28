@@ -187,9 +187,10 @@
     "sorting-visualizer",
     "query-parser",
     "pathfinding-astar",
-    "rate-limiter"
+    "rate-limiter",
+    "data-profiler"
   ],
-  "last_date": "2026-11-27",
+  "last_date": "2026-11-28",
   "category_counts": {
     "API Wrappers": 16,
     "Utilities": 17,
@@ -197,7 +198,7 @@
     "Games": 16,
     "Mini Apps": 17,
     "Algorithms": 17,
-    "Data Science": 16,
+    "Data Science": 17,
     "Networking": 14,
     "Databases": 13,
     "DevOps": 16,
