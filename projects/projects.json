@@ -188,12 +188,13 @@
     "query-parser",
     "pathfinding-astar",
     "rate-limiter",
-    "data-profiler"
+    "data-profiler",
+    "file-organizer"
   ],
-  "last_date": "2026-11-28",
+  "last_date": "2026-11-29",
   "category_counts": {
     "API Wrappers": 16,
-    "Utilities": 17,
+    "Utilities": 18,
     "Data Structures": 16,
     "Games": 16,
     "Mini Apps": 17,
