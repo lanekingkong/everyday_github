@@ -189,14 +189,15 @@
     "pathfinding-astar",
     "rate-limiter",
     "data-profiler",
-    "file-organizer"
+    "file-organizer",
+    "terminal-snake"
   ],
-  "last_date": "2026-11-29",
+  "last_date": "2026-11-30",
   "category_counts": {
     "API Wrappers": 16,
     "Utilities": 18,
     "Data Structures": 16,
-    "Games": 16,
+    "Games": 17,
     "Mini Apps": 17,
     "Algorithms": 17,
     "Data Science": 17,

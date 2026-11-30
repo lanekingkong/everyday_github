@@ -1,6 +1,6 @@
 # Terminal Snake Game
 
-> 🏷 **Games** · ⚡ Daily Code · 📅 2026-10-10
+> 🏷 **Games** · ⚡ Daily Code · 📅 2026-11-30
 
 Classic Snake in the terminal with keyboard controls, difficulty levels, high scores, and smooth rendering.
 
