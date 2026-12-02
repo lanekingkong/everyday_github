@@ -1,6 +1,6 @@
 # Multi-threaded Port Scanner
 
-> 🏷 **Networking** · ⚡ Daily Code · 📅 2026-10-15
+> 🏷 **Networking** · ⚡ Daily Code · 📅 2026-12-02
 
 Fast TCP port scanner with banner grabbing, service detection, and JSON/HTML report output.
 
