@@ -191,13 +191,14 @@
     "data-profiler",
     "file-organizer",
     "terminal-snake",
-    "port-scanner"
+    "port-scanner",
+    "bloom-filter"
   ],
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "category_counts": {
     "API Wrappers": 16,
     "Utilities": 18,
-    "Data Structures": 16,
+    "Data Structures": 17,
     "Games": 17,
     "Mini Apps": 17,
     "Algorithms": 17,
