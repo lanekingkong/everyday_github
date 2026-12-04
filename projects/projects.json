@@ -192,11 +192,12 @@
     "file-organizer",
     "terminal-snake",
     "port-scanner",
-    "bloom-filter"
+    "bloom-filter",
+    "github-api-wrapper"
   ],
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-04",
   "category_counts": {
-    "API Wrappers": 16,
+    "API Wrappers": 17,
     "Utilities": 18,
     "Data Structures": 17,
     "Games": 17,
