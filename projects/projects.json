@@ -194,9 +194,10 @@
     "port-scanner",
     "bloom-filter",
     "github-api-wrapper",
-    "pomodoro-timer"
+    "pomodoro-timer",
+    "hn-scraper"
   ],
-  "last_date": "2026-12-05",
+  "last_date": "2026-12-06",
   "category_counts": {
     "API Wrappers": 17,
     "Utilities": 18,
@@ -208,7 +209,7 @@
     "Networking": 15,
     "Databases": 13,
     "DevOps": 16,
-    "Web Scraping": 16,
+    "Web Scraping": 17,
     "System Design": 14
   }
 }
