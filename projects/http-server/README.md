@@ -1,6 +1,6 @@
 # HTTP Server from Scratch
 
-> 🏷 **Networking** · ⚡ Daily Code · 📅 2026-11-17
+> 🏷 **Networking** · ⚡ Daily Code · 📅 2026-12-07
 
 Build a minimal HTTP/1.1 server using raw sockets — routing, static files, middleware, keep-alive.
 
