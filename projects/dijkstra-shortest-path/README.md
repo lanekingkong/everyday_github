@@ -1,6 +1,6 @@
 # Dijkstra's Shortest Path on Real Map Data
 
-> 🏷 **Algorithms** · ⚡ Daily Code · 📅 2026-11-09
+> 🏷 **Algorithms** · ⚡ Daily Code · 📅 2026-12-11
 
 Find shortest routes on city graph data with priority-queue optimization and path reconstruction.
 
