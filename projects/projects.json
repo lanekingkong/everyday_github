@@ -199,14 +199,15 @@
     "http-server",
     "docker-healthcheck",
     "ci-cd-simulator",
-    "dijkstra-shortest-path"
+    "dijkstra-shortest-path",
+    "wordle-clone"
   ],
-  "last_date": "2026-12-11",
+  "last_date": "2026-12-12",
   "category_counts": {
     "API Wrappers": 17,
     "Utilities": 18,
     "Data Structures": 17,
-    "Games": 17,
+    "Games": 18,
     "Mini Apps": 18,
     "Algorithms": 18,
     "Data Science": 17,
