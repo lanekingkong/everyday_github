@@ -200,12 +200,13 @@
     "docker-healthcheck",
     "ci-cd-simulator",
     "dijkstra-shortest-path",
-    "wordle-clone"
+    "wordle-clone",
+    "git-stats"
   ],
-  "last_date": "2026-12-12",
+  "last_date": "2026-12-13",
   "category_counts": {
     "API Wrappers": 17,
-    "Utilities": 18,
+    "Utilities": 19,
     "Data Structures": 17,
     "Games": 18,
     "Mini Apps": 18,
