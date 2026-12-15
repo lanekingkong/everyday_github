@@ -201,11 +201,12 @@
     "ci-cd-simulator",
     "dijkstra-shortest-path",
     "wordle-clone",
-    "git-stats"
+    "git-stats",
+    "openai-playground"
   ],
-  "last_date": "2026-12-13",
+  "last_date": "2026-12-15",
   "category_counts": {
-    "API Wrappers": 17,
+    "API Wrappers": 18,
     "Utilities": 19,
     "Data Structures": 17,
     "Games": 18,
