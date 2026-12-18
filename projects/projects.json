@@ -204,16 +204,17 @@
     "git-stats",
     "openai-playground",
     "stock-analyzer",
-    "lru-cache"
+    "lru-cache",
+    "sorting-visualizer"
   ],
-  "last_date": "2026-12-17",
+  "last_date": "2026-12-18",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 19,
     "Data Structures": 18,
     "Games": 18,
     "Mini Apps": 18,
-    "Algorithms": 18,
+    "Algorithms": 19,
     "Data Science": 18,
     "Networking": 16,
     "Databases": 13,

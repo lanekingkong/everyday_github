@@ -1,6 +1,6 @@
 # Sorting Algorithm Visualizer
 
-> 🏷 **Algorithms** · ⚡ Daily Code · 📅 2026-11-24
+> 🏷 **Algorithms** · ⚡ Daily Code · 📅 2026-12-18
 
 Interactive visualization of bubble, merge, quick, and insertion sort with real-time step counting.
 
