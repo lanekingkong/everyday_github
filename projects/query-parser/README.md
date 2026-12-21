@@ -1,6 +1,6 @@
 # SQL Query Parser & Optimizer
 
-> 🏷 **Databases** · ⚡ Daily Code · 📅 2026-11-25
+> 🏷 **Databases** · ⚡ Daily Code · 📅 2026-12-21
 
 Parse SQL SELECT statements into AST, apply basic optimizations (predicate pushdown, index selection).
 

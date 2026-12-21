@@ -207,9 +207,10 @@
     "lru-cache",
     "sorting-visualizer",
     "password-generator",
-    "terminal-snake"
+    "terminal-snake",
+    "query-parser"
   ],
-  "last_date": "2026-12-20",
+  "last_date": "2026-12-21",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
@@ -219,7 +220,7 @@
     "Algorithms": 19,
     "Data Science": 18,
     "Networking": 16,
-    "Databases": 13,
+    "Databases": 14,
     "DevOps": 18,
     "Web Scraping": 17,
     "System Design": 14
