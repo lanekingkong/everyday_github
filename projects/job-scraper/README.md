@@ -1,6 +1,6 @@
 # Job Listing Aggregator
 
-> 🏷 **Web Scraping** · ⚡ Daily Code · 📅 2026-10-16
+> 🏷 **Web Scraping** · ⚡ Daily Code · 📅 2026-12-22
 
 Scrape job boards (LinkedIn, Indeed, Glassdoor), deduplicate, filter by keywords, export CSV.
 
