@@ -1,6 +1,6 @@
 # Rate Limiter — Token Bucket & Sliding Window
 
-> 🏷 **System Design** · ⚡ Daily Code · 📅 2026-11-27
+> 🏷 **System Design** · ⚡ Daily Code · 📅 2026-12-23
 
 Production-grade rate limiter with token bucket, sliding window log, and fixed window counter strategies.
 

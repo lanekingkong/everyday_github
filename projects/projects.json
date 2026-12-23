@@ -209,9 +209,10 @@
     "password-generator",
     "terminal-snake",
     "query-parser",
-    "job-scraper"
+    "job-scraper",
+    "rate-limiter"
   ],
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
@@ -224,6 +225,6 @@
     "Databases": 14,
     "DevOps": 18,
     "Web Scraping": 18,
-    "System Design": 14
+    "System Design": 15
   }
 }
