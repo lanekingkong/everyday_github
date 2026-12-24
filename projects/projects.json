@@ -210,9 +210,10 @@
     "terminal-snake",
     "query-parser",
     "job-scraper",
-    "rate-limiter"
+    "rate-limiter",
+    "packet-sniffer"
   ],
-  "last_date": "2026-12-23",
+  "last_date": "2026-12-24",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
@@ -221,7 +222,7 @@
     "Mini Apps": 18,
     "Algorithms": 19,
     "Data Science": 18,
-    "Networking": 16,
+    "Networking": 17,
     "Databases": 14,
     "DevOps": 18,
     "Web Scraping": 18,
