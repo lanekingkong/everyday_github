@@ -213,9 +213,10 @@
     "rate-limiter",
     "packet-sniffer",
     "http-server",
-    "cli-todo"
+    "cli-todo",
+    "hn-scraper"
   ],
-  "last_date": "2026-12-26",
+  "last_date": "2026-12-27",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
@@ -227,7 +228,7 @@
     "Networking": 18,
     "Databases": 14,
     "DevOps": 18,
-    "Web Scraping": 18,
+    "Web Scraping": 19,
     "System Design": 15
   }
 }
