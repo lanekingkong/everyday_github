@@ -214,13 +214,14 @@
     "packet-sniffer",
     "http-server",
     "cli-todo",
-    "hn-scraper"
+    "hn-scraper",
+    "bloom-filter"
   ],
-  "last_date": "2026-12-27",
+  "last_date": "2026-12-28",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
-    "Data Structures": 18,
+    "Data Structures": 19,
     "Games": 19,
     "Mini Apps": 19,
     "Algorithms": 19,
