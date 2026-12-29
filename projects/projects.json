@@ -215,9 +215,10 @@
     "http-server",
     "cli-todo",
     "hn-scraper",
-    "bloom-filter"
+    "bloom-filter",
+    "text-classifier"
   ],
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "category_counts": {
     "API Wrappers": 18,
     "Utilities": 20,
@@ -225,7 +226,7 @@
     "Games": 19,
     "Mini Apps": 19,
     "Algorithms": 19,
-    "Data Science": 18,
+    "Data Science": 19,
     "Networking": 18,
     "Databases": 14,
     "DevOps": 18,
