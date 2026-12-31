@@ -1,6 +1,6 @@
 # Terminal Pomodoro Timer
 
-> 🏷 **Mini Apps** · ⚡ Daily Code · 📅 2026-12-05
+> 🏷 **Mini Apps** · ⚡ Daily Code · 📅 2026-12-31
 
 Beautiful TUI Pomodoro timer with work/break cycles, sound notifications, session logging, and stats.
 
