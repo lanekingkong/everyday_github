@@ -218,11 +218,12 @@
     "bloom-filter",
     "text-classifier",
     "ci-cd-simulator",
-    "pomodoro-timer"
+    "pomodoro-timer",
+    "github-api-wrapper"
   ],
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "category_counts": {
-    "API Wrappers": 18,
+    "API Wrappers": 19,
     "Utilities": 20,
     "Data Structures": 19,
     "Games": 19,
