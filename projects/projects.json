@@ -219,14 +219,15 @@
     "text-classifier",
     "ci-cd-simulator",
     "pomodoro-timer",
-    "github-api-wrapper"
+    "github-api-wrapper",
+    "wordle-clone"
   ],
-  "last_date": "2027-01-01",
+  "last_date": "2027-01-02",
   "category_counts": {
     "API Wrappers": 19,
     "Utilities": 20,
     "Data Structures": 19,
-    "Games": 19,
+    "Games": 20,
     "Mini Apps": 20,
     "Algorithms": 19,
     "Data Science": 19,
